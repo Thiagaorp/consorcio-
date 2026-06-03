@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Guia Definitivo do Consórcio 2026 — Do Básico ao Avançado</title>
 <meta name="description" content="Aprenda a usar o consórcio para construir patrimônio sem pagar juros. Do básico ao avançado, estratégias de lance, cotas contempladas e muito mais."/>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '100325172603211');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
 <style>
@@ -860,6 +876,18 @@
       document.querySelectorAll('.faq-a').forEach(x => x.classList.remove('open'));
       document.querySelectorAll('.faq-q').forEach(x => x.classList.remove('open'));
       if (!isOpen) { a.classList.add('open'); q.classList.add('open'); }
+    });
+  });
+
+  // Meta Pixel — rastrear clique nos botões de compra
+  document.querySelectorAll('a[href*="kiwify.app"]').forEach(btn => {
+    btn.addEventListener('click', function() {
+      fbq('track', 'InitiateCheckout', {
+        content_name: 'Guia Definitivo do Consorcio 2026',
+        content_category: 'Ebook',
+        value: 19.00,
+        currency: 'BRL'
+      });
     });
   });
 </script>
