@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Guia Definitivo do Consórcio 2026 — Do Básico ao Avançado</title>
-<meta name="description" content="Aprenda a usar o consórcio para construir patrimônio sem pagar juros. Do básico ao avançado, estratégias de lance, cotas contempladas e muito mais."/>
+<title>Guia Definitivo do Consórcio 2026 — Pague até 60% menos que no financiamento</title>
+<meta name="description" content="Descubra como comprar imóvel e carro sem pagar juros. Estratégias de lance, cotas contempladas e os melhores consórcios de 2026. Guia completo + bônus por R$19."/>
+<meta property="og:title" content="Guia Definitivo do Consórcio 2026"/>
+<meta property="og:description" content="Compre imóvel pagando até 60% a menos que no financiamento. Guia completo do básico ao avançado + bônus exclusivo."/>
+<meta property="og:type" content="website"/>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -22,664 +25,551 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel Code -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,400&display=swap" rel="stylesheet"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --navy:    #0D1B2A;
-    --navy2:   #1B3A5C;
+    --navy:    #0A1626;
+    --navy2:   #12294A;
+    --navy3:   #1B3A5C;
     --gold:    #C9A84C;
     --gold-l:  #F0D080;
     --gold-d:  #8C7030;
-    --green:   #1A6B3C;
+    --green:   #157A45;
     --green-l: #22A05A;
     --white:   #FFFFFF;
     --off:     #F0EBD8;
     --muted:   #8A96A8;
-    --red:     #C0392B;
+    --red:     #E74C3C;
   }
 
   html { scroll-behavior: smooth; }
+  body { font-family: 'Outfit', sans-serif; background: var(--navy); color: var(--off); overflow-x: hidden; }
 
-  body {
-    font-family: 'Outfit', sans-serif;
-    background: var(--navy);
-    color: var(--off);
-    overflow-x: hidden;
-  }
-
-  /* ── ANNOUNCEMENT BAR ── */
+  /* ── TOP BAR ── */
   .top-bar {
-    background: var(--gold);
+    background: linear-gradient(90deg, var(--gold-d), var(--gold), var(--gold-d));
     color: var(--navy);
     text-align: center;
-    padding: 10px 16px;
-    font-size: .85rem;
-    font-weight: 700;
-    letter-spacing: .04em;
+    padding: 11px 16px;
+    font-size: .88rem;
+    font-weight: 800;
+    letter-spacing: .03em;
   }
+  .top-bar s { opacity: .6; font-weight: 600; }
 
   /* ── HERO ── */
   .hero {
-    background: linear-gradient(160deg, #0D1B2A 0%, #1B3A5C 60%, #0D1B2A 100%);
-    padding: 70px 20px 80px;
+    background:
+      radial-gradient(ellipse 900px 500px at 75% -10%, rgba(201,168,76,.14), transparent),
+      linear-gradient(165deg, #0A1626 0%, #12294A 55%, #0A1626 100%);
+    padding: 64px 20px 90px;
     position: relative;
     overflow: hidden;
   }
   .hero::before {
     content: '';
     position: absolute; inset: 0;
-    background: repeating-linear-gradient(
-      110deg,
-      transparent,
-      transparent 54px,
-      rgba(201,168,76,.06) 54px,
-      rgba(201,168,76,.06) 56px
-    );
+    background: repeating-linear-gradient(110deg, transparent, transparent 54px, rgba(201,168,76,.05) 54px, rgba(201,168,76,.05) 56px);
     pointer-events: none;
   }
-  .hero-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    gap: 56px;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-  .hero-book {
-    flex: 0 0 260px;
-    position: relative;
-  }
-  .book-wrap {
-    width: 220px;
-    background: var(--navy2);
-    border-radius: 6px;
-    padding: 22px 18px 28px 26px;
-    border-left: 14px solid var(--gold-d);
-    box-shadow: 8px 14px 40px rgba(0,0,0,.6);
-    position: relative;
-  }
-  .book-wrap::before {
-    content: '';
-    position: absolute;
-    left: 14px; top: 0; bottom: 0;
-    width: 4px;
-    background: var(--gold);
-  }
-  .book-year {
-    font-size: .75rem;
-    font-weight: 700;
-    color: var(--gold);
-    letter-spacing: .15em;
-    margin-bottom: 6px;
-  }
-  .book-label {
-    font-size: .62rem;
-    color: var(--muted);
-    letter-spacing: .1em;
-    margin-bottom: 4px;
-  }
-  .book-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.65rem;
-    font-weight: 700;
-    color: var(--gold);
-    line-height: 1.15;
-    margin-bottom: 6px;
-  }
-  .book-sub {
-    font-size: .7rem;
-    font-style: italic;
-    color: var(--off);
-    opacity: .7;
-    margin-bottom: 20px;
-  }
-  .book-key {
-    font-size: 2rem;
-    margin-bottom: 20px;
-    display: block;
-    text-align: center;
-  }
-  .book-edition {
-    font-size: .6rem;
-    color: var(--gold);
-    letter-spacing: .12em;
-    text-align: center;
-    border-top: 1px solid rgba(201,168,76,.3);
-    padding-top: 10px;
-  }
-  .bonus-chip {
-    position: absolute;
-    bottom: -18px;
-    right: -18px;
-    background: var(--green);
-    color: #fff;
-    border-radius: 6px;
-    padding: 10px 14px;
-    font-size: .7rem;
-    font-weight: 700;
-    text-align: center;
-    box-shadow: 0 4px 18px rgba(0,0,0,.4);
-    border: 2px solid var(--green-l);
-  }
-  .bonus-chip span { display: block; font-size: 1.4rem; font-weight: 800; line-height: 1; }
-
-  .hero-text { flex: 1; min-width: 280px; }
+  .hero-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 60px; align-items: center; flex-wrap: wrap; position: relative; }
+  .hero-text { flex: 1; min-width: 300px; }
   .eyebrow {
-    font-size: .75rem;
-    letter-spacing: .18em;
-    color: var(--gold);
-    font-weight: 600;
-    margin-bottom: 14px;
+    display: inline-block;
+    background: rgba(201,168,76,.12);
+    border: 1px solid rgba(201,168,76,.4);
+    color: var(--gold-l);
+    font-size: .72rem;
+    letter-spacing: .14em;
+    font-weight: 700;
+    padding: 7px 16px;
+    border-radius: 30px;
+    margin-bottom: 22px;
   }
   .hero-h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(2rem, 5vw, 3.2rem);
-    font-weight: 700;
+    font-size: clamp(2.1rem, 5.2vw, 3.4rem);
+    font-weight: 800;
     color: var(--white);
-    line-height: 1.15;
-    margin-bottom: 18px;
+    line-height: 1.12;
+    margin-bottom: 20px;
   }
   .hero-h1 em { color: var(--gold); font-style: italic; }
-  .hero-p {
-    font-size: 1.05rem;
-    line-height: 1.75;
-    color: var(--off);
-    opacity: .85;
-    margin-bottom: 28px;
-    max-width: 520px;
-  }
-  .hero-stats {
-    display: flex;
-    gap: 28px;
-    margin-bottom: 32px;
-    flex-wrap: wrap;
-  }
-  .stat { text-align: center; }
-  .stat-val {
-    font-size: 1.6rem;
-    font-weight: 800;
-    color: var(--gold);
-    display: block;
-  }
-  .stat-lab {
-    font-size: .72rem;
-    color: var(--muted);
-    letter-spacing: .05em;
-  }
-  .divider-stat { width: 1px; background: rgba(201,168,76,.25); }
+  .hero-p { font-size: 1.08rem; line-height: 1.75; color: var(--off); opacity: .85; margin-bottom: 26px; max-width: 540px; }
+  .hero-p strong { color: var(--gold-l); }
 
-  .cta-group { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
-  .btn-main {
-    display: inline-block;
+  .hero-bullets { list-style: none; margin-bottom: 30px; }
+  .hero-bullets li {
+    font-size: .95rem;
+    padding: 6px 0 6px 30px;
+    position: relative;
+    color: var(--off);
+  }
+  .hero-bullets li::before {
+    content: '✓';
+    position: absolute; left: 0;
+    width: 21px; height: 21px;
     background: var(--gold);
     color: var(--navy);
+    border-radius: 50%;
+    font-size: .75rem;
     font-weight: 800;
-    font-size: 1rem;
-    padding: 16px 34px;
-    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    top: 8px;
+  }
+
+  .cta-group { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+  .btn-main {
+    display: inline-block;
+    background: linear-gradient(180deg, var(--gold-l), var(--gold));
+    color: var(--navy);
+    font-weight: 900;
+    font-size: 1.05rem;
+    padding: 18px 38px;
+    border-radius: 10px;
     text-decoration: none;
-    letter-spacing: .03em;
+    letter-spacing: .02em;
     transition: transform .15s, box-shadow .15s;
-    box-shadow: 0 4px 20px rgba(201,168,76,.35);
+    box-shadow: 0 6px 26px rgba(201,168,76,.45);
+    text-align: center;
   }
-  .btn-main:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(201,168,76,.45); }
-  .btn-price {
-    font-size: .85rem;
-    color: var(--muted);
-  }
-  .btn-price strong { color: var(--gold-l); font-size: 1.1rem; }
+  .btn-main:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(201,168,76,.55); }
+  .price-tag { line-height: 1.3; }
+  .price-tag .old { font-size: .82rem; color: var(--muted); text-decoration: line-through; display: block; }
+  .price-tag .new { font-size: 1.35rem; color: var(--gold-l); font-weight: 800; }
 
-  /* ── SECTION BASE ── */
-  section { padding: 72px 20px; }
+  /* book mockup */
+  .hero-book { flex: 0 0 300px; display: flex; justify-content: center; position: relative; }
+  .book-stack { position: relative; }
+  .book-main {
+    width: 240px;
+    background: linear-gradient(155deg, #16304F, #0E2138);
+    border-radius: 8px;
+    padding: 26px 20px 30px 30px;
+    border-left: 16px solid var(--gold-d);
+    box-shadow: 22px 30px 60px rgba(0,0,0,.65);
+    position: relative;
+    transform: rotate(-2deg);
+  }
+  .book-main::before { content: ''; position: absolute; left: -3px; top: 0; bottom: 0; width: 4px; background: var(--gold); }
+  .bm-badge { display: inline-block; background: var(--gold); color: var(--navy); font-size: .6rem; font-weight: 800; letter-spacing: .12em; padding: 4px 12px; border-radius: 12px; margin-bottom: 10px; }
+  .bm-eyebrow { font-size: .58rem; color: var(--muted); letter-spacing: .12em; margin-bottom: 4px; }
+  .bm-title { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 800; color: var(--gold); line-height: 1.1; margin-bottom: 6px; }
+  .bm-sub { font-size: .72rem; font-style: italic; color: var(--off); opacity: .75; margin-bottom: 18px; }
+  .bm-stats { border-top: 1px solid rgba(201,168,76,.3); padding-top: 12px; display: flex; justify-content: space-between; }
+  .bm-stats div { text-align: center; }
+  .bm-stats .v { font-size: .82rem; font-weight: 800; color: var(--gold-l); display: block; }
+  .bm-stats .l { font-size: .5rem; color: var(--muted); }
+  .book-bonus {
+    position: absolute;
+    bottom: -30px; right: -34px;
+    width: 130px;
+    background: linear-gradient(155deg, #157A45, #0C5530);
+    border-radius: 6px;
+    padding: 14px 12px;
+    border-left: 8px solid #0A3D22;
+    box-shadow: 12px 16px 36px rgba(0,0,0,.55);
+    transform: rotate(4deg);
+    text-align: center;
+  }
+  .book-bonus .n { font-size: 2rem; font-weight: 900; color: var(--white); line-height: 1; }
+  .book-bonus .t { font-size: .58rem; font-weight: 700; color: #B8E6C9; letter-spacing: .08em; margin-top: 4px; }
+  .seal {
+    position: absolute;
+    top: -24px; left: -28px;
+    width: 88px; height: 88px;
+    background: radial-gradient(circle at 35% 30%, var(--gold-l), var(--gold-d));
+    border-radius: 50%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: var(--navy);
+    font-weight: 900;
+    box-shadow: 0 8px 24px rgba(0,0,0,.45);
+    transform: rotate(-12deg);
+    border: 3px dashed rgba(10,22,38,.35);
+  }
+  .seal .p1 { font-size: .58rem; }
+  .seal .p2 { font-size: 1.25rem; line-height: 1; }
+  .seal .p3 { font-size: .5rem; }
+
+  /* ── TRUST STRIP ── */
+  .trust-strip { background: #07101D; border-block: 1px solid rgba(201,168,76,.18); padding: 22px 20px; }
+  .trust-inner { max-width: 900px; margin: 0 auto; display: flex; justify-content: space-around; gap: 18px; flex-wrap: wrap; }
+  .trust-item { text-align: center; }
+  .trust-item .v { font-size: 1.5rem; font-weight: 800; color: var(--gold); display: block; }
+  .trust-item .l { font-size: .72rem; color: var(--muted); letter-spacing: .04em; }
+
+  /* ── SECTIONS ── */
+  section { padding: 76px 20px; }
   .container { max-width: 1000px; margin: 0 auto; }
-  .sec-label {
-    font-size: .72rem;
-    letter-spacing: .18em;
-    font-weight: 700;
-    color: var(--gold);
-    text-align: center;
-    margin-bottom: 10px;
-  }
-  .sec-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(1.6rem, 4vw, 2.2rem);
-    font-weight: 700;
-    text-align: center;
-    color: var(--white);
-    margin-bottom: 14px;
-  }
-  .sec-sub {
-    text-align: center;
-    color: var(--muted);
-    font-size: .95rem;
-    margin-bottom: 48px;
-    max-width: 560px;
-    margin-left: auto;
-    margin-right: auto;
-    line-height: 1.7;
-  }
-  .gold-rule {
-    width: 60px; height: 3px;
-    background: var(--gold);
-    margin: 16px auto 0;
-    border-radius: 2px;
-  }
+  .sec-label { font-size: .72rem; letter-spacing: .18em; font-weight: 800; color: var(--gold); text-align: center; margin-bottom: 12px; }
+  .sec-title { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 800; text-align: center; color: var(--white); margin-bottom: 14px; line-height: 1.2; }
+  .sec-title em { color: var(--gold); font-style: italic; }
+  .sec-sub { text-align: center; color: var(--muted); font-size: .98rem; margin: 0 auto 48px; max-width: 580px; line-height: 1.7; }
+  .gold-rule { width: 64px; height: 3px; background: var(--gold); margin: 18px auto 22px; border-radius: 2px; }
 
-  /* ── PROBLEM ── */
-  .problem { background: #08131F; }
-  .prob-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
-    margin-top: 40px;
+  /* ── COMPARISON ── */
+  .compare { background: #07101D; }
+  .comp-table { max-width: 760px; margin: 0 auto; border-radius: 14px; overflow: hidden; border: 1px solid rgba(255,255,255,.1); }
+  .comp-row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; }
+  .comp-row > div { padding: 15px 18px; font-size: .92rem; }
+  .comp-head > div { background: var(--navy2); font-weight: 800; font-size: .85rem; letter-spacing: .04em; }
+  .comp-head .fin { color: #FF8A7A; }
+  .comp-head .con { color: var(--green-l); }
+  .comp-row:nth-child(even) > div { background: rgba(255,255,255,.03); }
+  .comp-row .crit { color: var(--muted); font-size: .85rem; }
+  .comp-row .fin { color: #FFB3A8; }
+  .comp-row .con { color: #A8E6C3; font-weight: 600; }
+  .comp-total > div { background: rgba(201,168,76,.1) !important; border-top: 2px solid var(--gold); font-weight: 800; }
+  .comp-total .con { color: var(--gold-l); font-size: 1.05rem; }
+  .comp-note { text-align: center; font-size: .78rem; color: var(--muted); margin-top: 16px; }
+  .comp-punch {
+    max-width: 760px;
+    margin: 34px auto 0;
+    background: linear-gradient(90deg, rgba(201,168,76,.15), rgba(201,168,76,.05));
+    border-left: 4px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    padding: 22px 26px;
+    font-size: 1.05rem;
+    line-height: 1.65;
   }
-  .prob-card {
-    background: rgba(255,255,255,.04);
+  .comp-punch strong { color: var(--gold-l); font-size: 1.25rem; }
+
+  /* ── CURRICULUM ── */
+  .curric { background: var(--navy); }
+  .curric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  .cur-item {
+    display: flex; gap: 16px; align-items: flex-start;
+    background: rgba(255,255,255,.035);
     border: 1px solid rgba(255,255,255,.08);
     border-radius: 10px;
-    padding: 24px;
-    position: relative;
+    padding: 18px 20px;
+    transition: border-color .2s, transform .2s;
   }
-  .prob-icon { font-size: 1.8rem; margin-bottom: 12px; display: block; }
-  .prob-card h3 { font-size: .95rem; font-weight: 700; color: var(--white); margin-bottom: 8px; }
-  .prob-card p { font-size: .85rem; color: var(--muted); line-height: 1.6; }
-
-  /* ── WHAT YOU LEARN ── */
-  .learn { background: var(--navy); }
-  .learn-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-    gap: 16px;
-  }
-  .learn-item {
-    display: flex;
-    gap: 14px;
-    align-items: flex-start;
-    background: rgba(201,168,76,.06);
-    border: 1px solid rgba(201,168,76,.15);
-    border-radius: 8px;
-    padding: 16px 18px;
-  }
-  .learn-check {
-    color: var(--gold);
-    font-size: 1.1rem;
+  .cur-item:hover { border-color: rgba(201,168,76,.5); transform: translateY(-2px); }
+  .cur-num {
     flex-shrink: 0;
-    margin-top: 2px;
+    width: 38px; height: 38px;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 900;
+    font-size: 1rem;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
   }
-  .learn-item p { font-size: .9rem; line-height: 1.55; color: var(--off); }
+  .cur-item h4 { font-size: .92rem; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+  .cur-item p { font-size: .8rem; color: var(--muted); line-height: 1.55; }
 
   /* ── BONUS ── */
-  .bonus-sec { background: #071410; }
+  .bonus-sec { background: linear-gradient(180deg, #07101D, #071710); }
   .bonus-card {
-    background: linear-gradient(135deg, #0D2B1A, #134D2A);
+    background: linear-gradient(135deg, #0C2B1A, #12492B);
     border: 2px solid var(--green-l);
-    border-radius: 14px;
-    padding: 40px;
-    display: flex;
-    gap: 36px;
-    align-items: flex-start;
-    flex-wrap: wrap;
+    border-radius: 18px;
+    padding: 44px;
+    display: flex; gap: 40px; align-items: flex-start; flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
   }
-  .bonus-badge-big {
-    background: var(--green);
-    color: #fff;
+  .bonus-card::before {
+    content: 'BÔNUS';
+    position: absolute;
+    right: -30px; top: 18px;
+    background: var(--green-l);
+    color: #06301A;
+    font-size: .7rem;
+    font-weight: 900;
+    letter-spacing: .2em;
+    padding: 6px 46px;
+    transform: rotate(38deg);
+  }
+  .bonus-left { flex-shrink: 0; text-align: center; }
+  .bonus-15 {
+    width: 130px; height: 130px;
+    background: radial-gradient(circle at 35% 30%, #2ECC71, #117A43);
+    border-radius: 24px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    box-shadow: 0 14px 40px rgba(0,0,0,.4);
+    margin-bottom: 14px;
+  }
+  .bonus-15 .n { font-size: 3.4rem; font-weight: 900; color: #fff; line-height: 1; }
+  .bonus-15 .w { font-size: .62rem; font-weight: 800; letter-spacing: .18em; color: #C8F0D8; }
+  .bonus-value { font-size: .8rem; color: #8FD8AC; }
+  .bonus-value strong { color: #fff; }
+  .bonus-content { flex: 1; min-width: 260px; }
+  .bonus-content h3 { font-family: 'Playfair Display', serif; font-size: 1.55rem; color: #7FE0A8; margin-bottom: 12px; }
+  .bonus-content .bsub { font-size: .92rem; color: var(--off); opacity: .85; margin-bottom: 20px; line-height: 1.65; }
+  .bonus-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 20px; }
+  .bonus-list li { font-size: .87rem; color: var(--off); padding: 4px 0 4px 24px; position: relative; }
+  .bonus-list li::before { content: '▸'; color: var(--green-l); position: absolute; left: 4px; font-weight: 800; }
+
+  /* ── VALUE STACK ── */
+  .stack-sec { background: var(--navy); }
+  .stack { max-width: 620px; margin: 0 auto; }
+  .stack-item {
+    display: flex; justify-content: space-between; align-items: center;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.09);
     border-radius: 10px;
-    padding: 18px 24px;
-    text-align: center;
-    flex-shrink: 0;
-    min-width: 120px;
-  }
-  .bonus-badge-big .num { font-size: 2.8rem; font-weight: 800; display: block; line-height: 1; }
-  .bonus-badge-big .word { font-size: .75rem; letter-spacing: .1em; }
-  .bonus-content h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.4rem;
-    color: var(--green-l);
+    padding: 17px 22px;
     margin-bottom: 10px;
   }
-  .bonus-content .bonus-sub {
-    font-size: .9rem;
-    color: var(--off);
-    opacity: .8;
-    margin-bottom: 18px;
-    line-height: 1.6;
+  .stack-item .name { font-size: .93rem; font-weight: 600; }
+  .stack-item .name small { display: block; font-weight: 400; font-size: .76rem; color: var(--muted); margin-top: 2px; }
+  .stack-item .val { font-size: .9rem; color: var(--muted); text-decoration: line-through; white-space: nowrap; }
+  .stack-total {
+    display: flex; justify-content: space-between; align-items: center;
+    background: linear-gradient(90deg, rgba(201,168,76,.2), rgba(201,168,76,.08));
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-top: 18px;
   }
-  .bonus-list { list-style: none; }
-  .bonus-list li {
-    font-size: .88rem;
-    color: var(--off);
-    padding: 5px 0;
-    padding-left: 22px;
-    position: relative;
-  }
-  .bonus-list li::before { content: '▸'; color: var(--green-l); position: absolute; left: 0; }
-
-  /* ── FOR WHO ── */
-  .forw { background: var(--navy2); }
-  .forw-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
-  }
-  .forw-item {
-    background: rgba(255,255,255,.06);
-    border-radius: 10px;
-    padding: 22px 20px;
-    text-align: center;
-  }
-  .forw-item .icon { font-size: 2rem; margin-bottom: 12px; display: block; }
-  .forw-item h4 { font-size: .88rem; font-weight: 700; color: var(--white); margin-bottom: 6px; }
-  .forw-item p { font-size: .8rem; color: var(--muted); line-height: 1.55; }
+  .stack-total .lbl { font-weight: 800; font-size: 1rem; color: var(--white); }
+  .stack-total .prices { text-align: right; }
+  .stack-total .tot-old { font-size: .85rem; color: var(--muted); text-decoration: line-through; display: block; }
+  .stack-total .tot-new { font-size: 1.9rem; font-weight: 900; color: var(--gold-l); }
 
   /* ── PRICING ── */
-  .pricing { background: #08131F; }
+  .pricing { background: #07101D; }
   .price-card {
-    max-width: 480px;
-    margin: 0 auto;
-    background: linear-gradient(160deg, #1B3A5C, #0D2440);
+    max-width: 500px; margin: 0 auto;
+    background: linear-gradient(165deg, #16304F, #0C1E36);
     border: 2px solid var(--gold);
-    border-radius: 16px;
-    padding: 44px 40px;
+    border-radius: 20px;
+    padding: 48px 42px 42px;
     text-align: center;
-    box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 6px rgba(201,168,76,.08);
     position: relative;
   }
   .price-badge {
-    position: absolute;
-    top: -16px; left: 50%; transform: translateX(-50%);
-    background: var(--gold);
+    position: absolute; top: -17px; left: 50%; transform: translateX(-50%);
+    background: linear-gradient(90deg, var(--gold-l), var(--gold));
     color: var(--navy);
-    font-size: .75rem;
-    font-weight: 800;
-    padding: 6px 20px;
-    border-radius: 20px;
-    letter-spacing: .1em;
+    font-size: .74rem; font-weight: 900;
+    padding: 8px 26px;
+    border-radius: 22px;
+    letter-spacing: .12em;
     white-space: nowrap;
+    box-shadow: 0 4px 14px rgba(201,168,76,.4);
   }
-  .price-old {
-    font-size: .9rem;
-    color: var(--muted);
-    text-decoration: line-through;
-    margin-bottom: 6px;
-  }
-  .price-val {
-    font-size: 4rem;
-    font-weight: 800;
-    color: var(--gold-l);
-    line-height: 1;
-    margin-bottom: 4px;
-  }
-  .price-val sup { font-size: 1.6rem; vertical-align: super; }
-  .price-once {
-    font-size: .8rem;
-    color: var(--muted);
-    margin-bottom: 24px;
-    letter-spacing: .05em;
-  }
-  .price-includes {
-    text-align: left;
-    margin-bottom: 28px;
-  }
-  .price-includes li {
-    list-style: none;
-    font-size: .88rem;
-    color: var(--off);
-    padding: 7px 0;
-    border-bottom: 1px solid rgba(255,255,255,.07);
-    display: flex;
-    gap: 10px;
-    align-items: center;
-  }
-  .price-includes li .ic { color: var(--gold); }
+  .price-old { font-size: 1rem; color: var(--muted); text-decoration: line-through; margin-bottom: 4px; }
+  .price-val { font-size: 4.6rem; font-weight: 900; color: var(--gold-l); line-height: 1; margin-bottom: 2px; }
+  .price-val sup { font-size: 1.7rem; }
+  .price-once { font-size: .78rem; color: var(--muted); margin-bottom: 26px; letter-spacing: .06em; }
+  .price-includes { text-align: left; margin-bottom: 30px; list-style: none; }
+  .price-includes li { font-size: .89rem; color: var(--off); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.07); display: flex; gap: 12px; align-items: center; }
+  .price-includes li .ic { color: var(--gold); flex-shrink: 0; }
   .btn-buy {
     display: block;
-    background: var(--gold);
+    background: linear-gradient(180deg, var(--gold-l), var(--gold));
     color: var(--navy);
-    font-weight: 800;
-    font-size: 1.1rem;
-    padding: 18px;
-    border-radius: 10px;
+    font-weight: 900;
+    font-size: 1.12rem;
+    padding: 19px;
+    border-radius: 12px;
     text-decoration: none;
-    margin-bottom: 16px;
+    margin-bottom: 18px;
     transition: transform .15s, box-shadow .15s;
-    box-shadow: 0 6px 24px rgba(201,168,76,.4);
-    letter-spacing: .03em;
+    box-shadow: 0 8px 28px rgba(201,168,76,.45);
+    letter-spacing: .02em;
+    animation: pulse 2.4s infinite;
   }
-  .btn-buy:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(201,168,76,.5); }
-  .guarantee {
-    font-size: .8rem;
-    color: var(--muted);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 8px 28px rgba(201,168,76,.45); }
+    50%      { box-shadow: 0 8px 40px rgba(201,168,76,.75); }
   }
+  .btn-buy:hover { transform: translateY(-3px); animation: none; box-shadow: 0 14px 40px rgba(201,168,76,.6); }
+  .pay-row { display: flex; justify-content: center; gap: 14px; font-size: .74rem; color: var(--muted); flex-wrap: wrap; }
 
-  /* ── GUARANTEE SECTION ── */
-  .guar-sec { background: var(--navy); }
+  /* ── GUARANTEE ── */
+  .guar-sec { background: var(--navy); padding-block: 60px; }
   .guar-card {
-    max-width: 680px;
-    margin: 0 auto;
+    max-width: 720px; margin: 0 auto;
     background: rgba(255,255,255,.04);
-    border: 1px solid rgba(255,255,255,.1);
-    border-radius: 14px;
-    padding: 40px;
-    text-align: center;
+    border: 1px solid rgba(201,168,76,.3);
+    border-radius: 18px;
+    padding: 40px 44px;
+    display: flex; gap: 32px; align-items: center; flex-wrap: wrap;
   }
-  .guar-icon { font-size: 3.5rem; margin-bottom: 18px; }
-  .guar-card h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.5rem;
-    color: var(--white);
-    margin-bottom: 14px;
+  .guar-shield {
+    flex-shrink: 0;
+    width: 110px; height: 110px;
+    background: radial-gradient(circle at 35% 30%, var(--gold-l), var(--gold-d));
+    border-radius: 50%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: var(--navy); font-weight: 900;
+    box-shadow: 0 10px 30px rgba(201,168,76,.3);
   }
-  .guar-card p { font-size: .9rem; color: var(--muted); line-height: 1.75; max-width: 480px; margin: 0 auto; }
+  .guar-shield .d { font-size: 2rem; line-height: 1; }
+  .guar-shield .t { font-size: .6rem; letter-spacing: .06em; }
+  .guar-txt { flex: 1; min-width: 240px; }
+  .guar-txt h3 { font-family: 'Playfair Display', serif; font-size: 1.45rem; color: var(--white); margin-bottom: 10px; }
+  .guar-txt p { font-size: .92rem; color: var(--muted); line-height: 1.75; }
+  .guar-txt strong { color: var(--gold-l); }
 
   /* ── FAQ ── */
-  .faq-sec { background: #08131F; }
-  .faq-list { max-width: 700px; margin: 0 auto; }
-  .faq-item {
-    border-bottom: 1px solid rgba(255,255,255,.08);
-    padding: 20px 0;
-  }
-  .faq-q {
-    font-size: .95rem;
-    font-weight: 700;
-    color: var(--white);
-    cursor: pointer;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-  }
-  .faq-q::after { content: '+'; color: var(--gold); font-size: 1.3rem; flex-shrink: 0; }
-  .faq-q.open::after { content: '−'; }
-  .faq-a {
-    font-size: .88rem;
-    color: var(--muted);
-    line-height: 1.75;
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height .3s ease, padding .3s;
-  }
-  .faq-a.open { max-height: 300px; padding-top: 14px; }
+  .faq-sec { background: #07101D; }
+  .faq-list { max-width: 720px; margin: 0 auto; }
+  .faq-item { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08); border-radius: 10px; margin-bottom: 10px; overflow: hidden; }
+  .faq-q { font-size: .95rem; font-weight: 700; color: var(--white); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 22px; }
+  .faq-q::after { content: '+'; color: var(--gold); font-size: 1.4rem; flex-shrink: 0; transition: transform .25s; }
+  .faq-q.open::after { transform: rotate(45deg); }
+  .faq-a { font-size: .88rem; color: var(--muted); line-height: 1.75; max-height: 0; overflow: hidden; transition: max-height .3s ease; padding-inline: 22px; }
+  .faq-a.open { max-height: 300px; padding-bottom: 18px; }
 
   /* ── FINAL CTA ── */
   .final-cta {
-    background: linear-gradient(135deg, var(--navy2), #0D1B2A);
+    background:
+      radial-gradient(ellipse 700px 400px at 50% 120%, rgba(201,168,76,.18), transparent),
+      linear-gradient(180deg, var(--navy), var(--navy2));
     text-align: center;
-    padding: 80px 20px;
+    padding: 90px 20px;
     border-top: 3px solid var(--gold);
   }
-  .final-cta h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(1.8rem, 4vw, 2.6rem);
-    color: var(--white);
-    margin-bottom: 16px;
-  }
-  .final-cta p { font-size: 1rem; color: var(--muted); margin-bottom: 36px; max-width: 500px; margin-left: auto; margin-right: auto; line-height: 1.7; }
+  .final-cta h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 4.4vw, 2.8rem); color: var(--white); margin-bottom: 18px; }
+  .final-cta h2 em { color: var(--gold); font-style: italic; }
+  .final-cta p { font-size: 1.02rem; color: var(--muted); margin: 0 auto 38px; max-width: 520px; line-height: 1.7; }
 
-  /* ── FOOTER ── */
-  footer {
-    background: #060E18;
-    text-align: center;
-    padding: 28px 20px;
-    border-top: 1px solid rgba(255,255,255,.06);
-  }
-  footer p { font-size: .78rem; color: var(--muted); line-height: 1.8; }
+  footer { background: #050B14; text-align: center; padding: 30px 20px 110px; border-top: 1px solid rgba(255,255,255,.06); }
+  footer p { font-size: .76rem; color: var(--muted); line-height: 1.9; }
   footer a { color: var(--gold); text-decoration: none; }
 
-  /* ── STICKY CTA (mobile) ── */
+  /* ── STICKY CTA ── */
   .sticky-cta {
-    position: fixed;
-    bottom: 0; left: 0; right: 0;
-    background: var(--gold);
-    padding: 14px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(90deg, var(--gold-d), var(--gold));
+    padding: 13px 18px;
+    display: flex; justify-content: center; gap: 16px; align-items: center;
     z-index: 999;
-    display: none;
+    box-shadow: 0 -6px 24px rgba(0,0,0,.4);
   }
-  .sticky-cta p { font-size: .85rem; font-weight: 700; color: var(--navy); }
-  .sticky-cta a {
-    background: var(--navy);
-    color: var(--gold);
-    font-size: .85rem;
-    font-weight: 800;
-    padding: 10px 20px;
-    border-radius: 6px;
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  @media (max-width: 640px) { .sticky-cta { display: flex; } }
+  .sticky-cta p { font-size: .88rem; font-weight: 800; color: var(--navy); }
+  .sticky-cta p s { opacity: .55; }
+  .sticky-cta a { background: var(--navy); color: var(--gold-l); font-size: .88rem; font-weight: 800; padding: 11px 24px; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+
   @media (max-width: 640px) {
-    .hero-inner { flex-direction: column; align-items: center; text-align: center; }
-    .hero-stats { justify-content: center; }
+    .hero { padding-top: 44px; }
+    .hero-inner { flex-direction: column-reverse; text-align: center; }
+    .hero-bullets { text-align: left; max-width: 320px; margin-inline: auto; }
     .cta-group { justify-content: center; }
-    .bonus-card { flex-direction: column; align-items: center; text-align: center; }
-    .price-card { padding: 44px 24px; }
+    .hero-book { margin-top: 10px; }
+    .bonus-card { flex-direction: column; align-items: center; text-align: center; padding: 36px 26px; }
+    .bonus-list { text-align: left; }
+    .price-card { padding: 44px 24px 36px; }
+    .guar-card { flex-direction: column; text-align: center; padding: 34px 26px; }
+    .comp-row > div { padding: 12px 10px; font-size: .78rem; }
   }
 </style>
 </head>
 <body>
 
-<!-- TOP BAR -->
-<div class="top-bar">
-  🔥 LANÇAMENTO — Preço especial de R$ 19,00 por tempo limitado!
-</div>
+<div class="top-bar">🔥 OFERTA DE LANÇAMENTO — de <s>R$ 97</s> por apenas R$ 19,00 • Acesso imediato</div>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-book">
-      <div class="book-wrap">
-        <div class="book-year">EDIÇÃO 2026</div>
-        <div class="book-label">GUIA DEFINITIVO DO</div>
-        <div class="book-title">CONSÓRCIO</div>
-        <div class="book-sub">Do Básico ao Avançado</div>
-        <span class="book-key">🔑</span>
-        <div class="book-edition">C O N S Ó R C I O &nbsp; 2 0 2 6</div>
-      </div>
-      <div class="bonus-chip">
-        BÔNUS<br>
-        <span>+1</span>
-        EBOOK
-      </div>
-    </div>
-
     <div class="hero-text">
-      <div class="eyebrow">GUIA DEFINITIVO DO CONSÓRCIO 2026</div>
-      <h1 class="hero-h1">
-        Compre imóvel pagando<br>
-        <em>até 60% a menos</em><br>
-        que no financiamento
-      </h1>
-      <p class="hero-p">
-        O consórcio é o segredo que bancos não têm interesse em te ensinar.
-        Este guia te mostra como usar essa ferramenta para construir
-        patrimônio sem pagar juros absurdos.
-      </p>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-val">11 Mi</span>
-          <span class="stat-lab">consorciados</span>
-        </div>
-        <div class="divider-stat"></div>
-        <div class="stat">
-          <span class="stat-val">60+</span>
-          <span class="stat-lab">anos no mercado</span>
-        </div>
-        <div class="divider-stat"></div>
-        <div class="stat">
-          <span class="stat-val">R$750Bi</span>
-          <span class="stat-lab">gerenciados</span>
-        </div>
-      </div>
+      <span class="eyebrow">✦ GUIA DEFINITIVO DO CONSÓRCIO — EDIÇÃO 2026</span>
+      <h1 class="hero-h1">O mesmo imóvel.<br><em>R$ 365.960 a menos.</em></h1>
+      <p class="hero-p">Num financiamento de R$ 400 mil, você paga quase <strong>R$ 796 mil</strong> ao banco. No consórcio, cerca de <strong>R$ 430 mil</strong>. A diferença compra outro imóvel — e este guia te mostra o caminho completo, do zero.</p>
+      <ul class="hero-bullets">
+        <li>Como ser contemplado <strong>mais rápido</strong> com estratégia de lance</li>
+        <li>Cotas contempladas: onde comprar <strong>sem cair em golpe</strong></li>
+        <li>Ranking honesto dos <strong>melhores consórcios de 2026</strong></li>
+        <li>Estratégias de <strong>alavancagem</strong> que investidores usam</li>
+      </ul>
       <div class="cta-group">
-        <a href="https://kiwify.app/D9H5K1o" class="btn-main" target="_blank">
-          QUERO APRENDER AGORA →
-        </a>
-        <div class="btn-price">
-          por apenas <strong>R$ 19,00</strong>
+        <a href="https://kiwify.app/D9H5K1o" class="btn-main" target="_blank">QUERO O GUIA COMPLETO →</a>
+        <div class="price-tag">
+          <span class="old">de R$ 97,00</span>
+          <span class="new">R$ 19,00</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-book">
+      <div class="book-stack">
+        <div class="seal"><span class="p1">2 EBOOKS</span><span class="p2">R$19</span><span class="p3">HOJE</span></div>
+        <div class="book-main">
+          <span class="bm-badge">EDIÇÃO 2026</span>
+          <div class="bm-eyebrow">GUIA DEFINITIVO DO</div>
+          <div class="bm-title">CONSÓRCIO</div>
+          <div class="bm-sub">Do Básico ao Avançado</div>
+          <div class="bm-stats">
+            <div><span class="v">10</span><span class="l">CAPÍTULOS</span></div>
+            <div><span class="v">35+</span><span class="l">PÁGINAS</span></div>
+            <div><span class="v">2026</span><span class="l">ATUALIZADO</span></div>
+          </div>
+        </div>
+        <div class="book-bonus">
+          <div class="n">15</div>
+          <div class="t">SEGREDOS DOS CONSORCIADOS MILIONÁRIOS</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROBLEM -->
-<section class="problem">
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item"><span class="v">11 Mi</span><span class="l">consorciados no Brasil</span></div>
+    <div class="trust-item"><span class="v">R$ 750 Bi</span><span class="l">em créditos gerenciados</span></div>
+    <div class="trust-item"><span class="v">60+ anos</span><span class="l">de mercado regulado</span></div>
+    <div class="trust-item"><span class="v">Bacen</span><span class="l">fiscalizado pelo governo</span></div>
+  </div>
+</div>
+
+<!-- COMPARISON -->
+<section class="compare">
   <div class="container">
-    <div class="sec-label">O PROBLEMA</div>
-    <h2 class="sec-title">Por que a maioria perde dinheiro no consórcio?</h2>
+    <div class="sec-label">A MATEMÁTICA QUE O BANCO ESCONDE</div>
+    <h2 class="sec-title">Financiamento vs Consórcio:<br><em>a conta real</em></h2>
     <div class="gold-rule"></div>
-    <p class="sec-sub">Não é falta de dinheiro. É falta de informação certa.</p>
-    <div class="prob-grid">
-      <div class="prob-card">
-        <span class="prob-icon">😰</span>
-        <h3>Assina sem ler o contrato</h3>
-        <p>E descobre cláusulas desfavoráveis meses depois — como multas de cancelamento de 20%+.</p>
+    <p class="sec-sub">Imóvel de R$ 400.000 em 180 meses. Os números falam sozinhos:</p>
+    <div class="comp-table">
+      <div class="comp-row comp-head">
+        <div></div><div class="fin">FINANCIAMENTO</div><div class="con">CONSÓRCIO</div>
       </div>
-      <div class="prob-card">
-        <span class="prob-icon">🎲</span>
-        <h3>Só espera o sorteio</h3>
-        <p>E fica anos sem ser contemplado, sem saber que existe uma estratégia para antecipar.</p>
+      <div class="comp-row">
+        <div class="crit">Custo do dinheiro</div><div class="fin">~10,5% juros a.a.</div><div class="con">0% de juros</div>
       </div>
-      <div class="prob-card">
-        <span class="prob-icon">🏦</span>
-        <h3>Escolhe o consórcio errado</h3>
-        <p>Paga taxas desnecessárias ou entra em grupo com alta inadimplência sem saber.</p>
+      <div class="comp-row">
+        <div class="crit">Parcela inicial</div><div class="fin">~R$ 4.422</div><div class="con">~R$ 2.555</div>
       </div>
-      <div class="prob-card">
-        <span class="prob-icon">🚨</span>
-        <h3>Cai em golpes</h3>
-        <p>Compra "cotas contempladas" de empresas não autorizadas e perde todo o investimento.</p>
+      <div class="comp-row">
+        <div class="crit">Total pago</div><div class="fin">~R$ 795.960</div><div class="con">~R$ 430.000</div>
       </div>
+      <div class="comp-row comp-total">
+        <div class="crit" style="color:var(--white)">Economia</div><div class="fin">—</div><div class="con">R$ 365.960</div>
+      </div>
+    </div>
+    <p class="comp-note">*Valores aproximados. A comparação completa, com todos os cenários, está no Capítulo 1 do guia.</p>
+    <div class="comp-punch">
+      Este guia custa <strong>R$ 19</strong>. O erro de escolher o consórcio errado custa <strong>R$ 30.000+</strong>. Você decide qual conta prefere pagar.
     </div>
   </div>
 </section>
 
-<!-- WHAT YOU LEARN -->
-<section class="learn">
+<!-- CURRICULUM -->
+<section class="curric">
   <div class="container">
-    <div class="sec-label">O QUE VOCÊ VAI APRENDER</div>
-    <h2 class="sec-title">Tudo que você precisa saber sobre consórcio</h2>
+    <div class="sec-label">CONTEÚDO COMPLETO</div>
+    <h2 class="sec-title">10 capítulos, <em>do zero ao avançado</em></h2>
     <div class="gold-rule"></div>
-    <p class="sec-sub">Do básico ao avançado — em linguagem clara, sem enrolação.</p>
-    <div class="learn-grid">
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>O que é consórcio</strong> e como ele realmente funciona — sem mitos</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Todos os tipos:</strong> imóvel, veículo, moto, pesados e serviços</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Bancos vs Financeiras</strong> — comparativo honesto para escolher certo</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Como comprar sua cota</strong> sem cair em armadilhas contratuais</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Lance livre, fixo, embutido e FGTS</strong> — como usar cada um estrategicamente</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Como ser contemplado mais rápido</strong> sem precisar da sorte</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Alavancagem de capital</strong> — como investidores usam consórcio para enriquecer</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Cotas contempladas:</strong> onde comprar com segurança e como evitar golpes</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Ranking dos melhores consórcios de 2026</strong> que realmente valem a pena</p></div>
-      <div class="learn-item"><span class="learn-check">✔</span><p><strong>Os 7 erros fatais</strong> que fazem as pessoas perderem dinheiro</p></div>
+    <p class="sec-sub">Nada de teoria vazia — cada capítulo termina com ação prática.</p>
+    <div class="curric-grid">
+      <div class="cur-item"><div class="cur-num">1</div><div><h4>O que é Consórcio e Como Funciona</h4><p>Anatomia da parcela, fundo comum e a comparação definitiva com o financiamento.</p></div></div>
+      <div class="cur-item"><div class="cur-num">2</div><div><h4>Tipos de Consórcio</h4><p>Imóvel, veículo, moto, pesados e serviços — qual faz sentido para o seu objetivo.</p></div></div>
+      <div class="cur-item"><div class="cur-num">3</div><div><h4>Bancos vs Financeiras</h4><p>Comparativo honesto com critérios, notas e o veredicto para cada perfil.</p></div></div>
+      <div class="cur-item"><div class="cur-num">4</div><div><h4>Como Comprar sua Cota</h4><p>Passo a passo da assinatura, checklist de contrato e documentação completa.</p></div></div>
+      <div class="cur-item"><div class="cur-num">5</div><div><h4>Como Ser Contemplado Mais Rápido</h4><p>Lance livre, fixo, embutido e FGTS — e os meses de menor concorrência.</p></div></div>
+      <div class="cur-item"><div class="cur-num">6</div><div><h4>Alavancagem de Capital</h4><p>Efeito escada, flip imobiliário, consórcio PJ e FGTS como multiplicador.</p></div></div>
+      <div class="cur-item"><div class="cur-num">7</div><div><h4>Cotas Contempladas</h4><p>Onde comprar com segurança, como calcular o ágio e o golpe mais comum do mercado.</p></div></div>
+      <div class="cur-item"><div class="cur-num">8</div><div><h4>Os Melhores Consórcios de 2026</h4><p>Ranking por categoria com taxas, prazos e diferenciais de cada administradora.</p></div></div>
+      <div class="cur-item"><div class="cur-num">9</div><div><h4>Erros Fatais e Como Evitá-los</h4><p>Os 7 erros que custam dezenas de milhares de reais — com a solução de cada um.</p></div></div>
+      <div class="cur-item"><div class="cur-num">10</div><div><h4>Plano de Ação de 30 Dias</h4><p>Semana a semana: do diagnóstico à assinatura, com metas por perfil de renda.</p></div></div>
     </div>
   </div>
 </section>
@@ -687,71 +577,48 @@ src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></n
 <!-- BONUS -->
 <section class="bonus-sec">
   <div class="container">
-    <div class="sec-label">BÔNUS EXCLUSIVO</div>
-    <h2 class="sec-title">Você não recebe só um ebook — recebe dois</h2>
+    <div class="sec-label">E TEM MAIS</div>
+    <h2 class="sec-title">Bônus: <em>Os 15 Segredos dos Consorciados Milionários</em></h2>
     <div class="gold-rule"></div>
-    <p class="sec-sub" style="margin-bottom:36px">O bônus vale mais que o produto principal.</p>
+    <p class="sec-sub">Um segundo ebook completo — 8 módulos de táticas que não estão no guia principal.</p>
     <div class="bonus-card">
-      <div class="bonus-badge-big">
-        <span class="num">15</span>
-        <span class="word">SEGREDOS</span>
+      <div class="bonus-left">
+        <div class="bonus-15"><span class="n">15</span><span class="w">SEGREDOS</span></div>
+        <div class="bonus-value">valor real: <strong>R$ 37</strong> — hoje: <strong>grátis</strong></div>
       </div>
       <div class="bonus-content">
-        <h3>Os 15 Segredos dos Consorciados Milionários</h3>
-        <p class="bonus-sub">
-          Táticas avançadas, scripts de negociação, casos reais analisados e planilhas práticas
-          para multiplicar seu patrimônio com consórcio. Conteúdo que vai muito além do guia principal.
-        </p>
+        <h3>O que tem dentro:</h3>
+        <p class="bsub">15 segredos com impacto financeiro calculado + ferramentas práticas prontas para usar:</p>
         <ul class="bonus-list">
-          <li>Scripts prontos de negociação com administradoras</li>
-          <li>Planilha mestre para comparar qualquer consórcio</li>
-          <li>Calendário estratégico de lances por mês</li>
-          <li>15 casos reais — o que funcionou e o que deu errado</li>
-          <li>Mini-curso: consórcio como renda passiva em 8 etapas</li>
-          <li>Checklist completo do consorciado inteligente</li>
+          <li>Scripts de negociação com administradoras</li>
+          <li>Planilha mestre de comparação</li>
+          <li>Calendário estratégico de lances</li>
+          <li>15 casos reais analisados</li>
+          <li>Checklists de cada fase da jornada</li>
+          <li>Erros raros que custam caro</li>
+          <li>Mini-curso: renda passiva em 8 etapas</li>
+          <li>Calculadora de decisão de lance</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FOR WHO -->
-<section class="forw">
+<!-- VALUE STACK -->
+<section class="stack-sec">
   <div class="container">
-    <div class="sec-label">PARA QUEM É</div>
-    <h2 class="sec-title">Este guia foi feito para você</h2>
+    <div class="sec-label">TUDO QUE VOCÊ LEVA</div>
+    <h2 class="sec-title">O pacote completo</h2>
     <div class="gold-rule"></div>
-    <br><br>
-    <div class="forw-grid">
-      <div class="forw-item">
-        <span class="icon">🏠</span>
-        <h4>Quer comprar imóvel</h4>
-        <p>Sem pagar os juros absurdos do financiamento bancário.</p>
-      </div>
-      <div class="forw-item">
-        <span class="icon">🚗</span>
-        <h4>Quer trocar de carro</h4>
-        <p>Com estratégia — pagando até 40% menos que no financiamento.</p>
-      </div>
-      <div class="forw-item">
-        <span class="icon">💼</span>
-        <h4>Quer começar a investir</h4>
-        <p>E não sabe por onde começar para construir patrimônio.</p>
-      </div>
-      <div class="forw-item">
-        <span class="icon">⏩</span>
-        <h4>Já tem consórcio</h4>
-        <p>E quer ser contemplado mais rápido com estratégias de lance.</p>
-      </div>
-      <div class="forw-item">
-        <span class="icon">📈</span>
-        <h4>Quer renda passiva</h4>
-        <p>E está buscando formas inteligentes de acumular imóveis.</p>
-      </div>
-      <div class="forw-item">
-        <span class="icon">🏢</span>
-        <h4>Tem empresa (PJ/MEI)</h4>
-        <p>E quer usar consórcio para expandir sem comprometer o caixa.</p>
+    <div class="stack">
+      <div class="stack-item"><div class="name">📘 Guia Definitivo do Consórcio 2026<small>10 capítulos + glossário — do básico ao avançado</small></div><div class="val">R$ 47</div></div>
+      <div class="stack-item"><div class="name">🎁 Os 15 Segredos dos Consorciados Milionários<small>8 módulos de táticas avançadas</small></div><div class="val">R$ 37</div></div>
+      <div class="stack-item"><div class="name">📊 Planilha Mestre de Comparação<small>Compare 3 administradoras com pontuação final</small></div><div class="val">R$ 27</div></div>
+      <div class="stack-item"><div class="name">🗣️ Scripts de Negociação Prontos<small>5 roteiros palavra por palavra</small></div><div class="val">R$ 19</div></div>
+      <div class="stack-item"><div class="name">📅 Calendário Estratégico de Lances<small>Os melhores meses para dar lance</small></div><div class="val">R$ 15</div></div>
+      <div class="stack-total">
+        <div class="lbl">Valor total do pacote</div>
+        <div class="prices"><span class="tot-old">R$ 145</span><span class="tot-new">R$ 19</span></div>
       </div>
     </div>
   </div>
@@ -760,27 +627,23 @@ src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></n
 <!-- PRICING -->
 <section class="pricing">
   <div class="container">
-    <div class="sec-label">INVESTIMENTO</div>
-    <h2 class="sec-title">Quanto vale R$365.000 de economia?</h2>
+    <div class="sec-label">GARANTA O SEU</div>
+    <h2 class="sec-title">Acesso imediato, <em>risco zero</em></h2>
     <div class="gold-rule"></div>
-    <p class="sec-sub">A diferença entre um consórcio bem escolhido e um mal escolhido pode ser R$30.000 ou mais. Este guia custa R$19,00.</p>
     <div class="price-card">
       <div class="price-badge">✦ PREÇO DE LANÇAMENTO ✦</div>
-      <div class="price-old">De R$ 97,00</div>
+      <div class="price-old">De R$ 97,00 por</div>
       <div class="price-val"><sup>R$</sup>19</div>
-      <div class="price-once">PAGAMENTO ÚNICO • ACESSO VITALÍCIO</div>
+      <div class="price-once">PAGAMENTO ÚNICO • ACESSO VITALÍCIO • PDF</div>
       <ul class="price-includes">
-        <li><span class="ic">📘</span> Guia Definitivo do Consórcio 2026 (PDF)</li>
-        <li><span class="ic">🎁</span> BÔNUS: Os 15 Segredos dos Consorciados Milionários (PDF)</li>
-        <li><span class="ic">📊</span> Planilha Mestre de Comparação de Consórcios</li>
-        <li><span class="ic">📅</span> Calendário Estratégico de Lances</li>
-        <li><span class="ic">✅</span> Checklists e Scripts de Negociação</li>
-        <li><span class="ic">🔒</span> Garantia total de 7 dias</li>
+        <li><span class="ic">✅</span> Guia Definitivo do Consórcio 2026 completo</li>
+        <li><span class="ic">✅</span> Bônus: Os 15 Segredos dos Consorciados Milionários</li>
+        <li><span class="ic">✅</span> Planilhas, scripts e checklists inclusos</li>
+        <li><span class="ic">✅</span> Leia em qualquer dispositivo — celular, tablet, PC</li>
+        <li><span class="ic">✅</span> Garantia incondicional de 7 dias</li>
       </ul>
-      <a href="https://kiwify.app/D9H5K1o" class="btn-buy" target="_blank">
-        SIM! QUERO MEU GUIA AGORA →
-      </a>
-      <div class="guarantee">🔒 Pagamento 100% seguro pela Kiwify</div>
+      <a href="https://kiwify.app/D9H5K1o" class="btn-buy" target="_blank">SIM! QUERO MEU ACESSO AGORA →</a>
+      <div class="pay-row"><span>💳 Cartão</span><span>⚡ PIX</span><span>🔒 Pagamento seguro Kiwify</span></div>
     </div>
   </div>
 </section>
@@ -789,13 +652,11 @@ src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></n
 <section class="guar-sec">
   <div class="container">
     <div class="guar-card">
-      <div class="guar-icon">🛡️</div>
-      <h3>Garantia Incondicional de 7 Dias</h3>
-      <p>
-        Se por qualquer motivo você não ficar satisfeito com o conteúdo, basta enviar um e-mail
-        em até 7 dias após a compra e devolvemos 100% do seu dinheiro. Sem perguntas,
-        sem burocracia. O risco é todo nosso.
-      </p>
+      <div class="guar-shield"><span class="d">7</span><span class="t">DIAS</span></div>
+      <div class="guar-txt">
+        <h3>Garantia Incondicional de 7 Dias</h3>
+        <p>Leia o guia inteiro. Aplique o que quiser. Se em até 7 dias você achar que não valeu <strong>10x o que pagou</strong>, é só pedir o reembolso na própria Kiwify — devolvemos <strong>100% do valor</strong>, sem perguntas e sem burocracia. O risco é todo nosso.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -804,34 +665,16 @@ src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></n
 <section class="faq-sec">
   <div class="container">
     <div class="sec-label">DÚVIDAS FREQUENTES</div>
-    <h2 class="sec-title">Perguntas e Respostas</h2>
+    <h2 class="sec-title">Perguntas e respostas</h2>
     <div class="gold-rule"></div>
-    <br><br>
+    <br>
     <div class="faq-list">
-      <div class="faq-item">
-        <div class="faq-q">Como vou receber o material?</div>
-        <div class="faq-a">Após a confirmação do pagamento, você recebe um e-mail com o link de acesso imediato aos dois PDFs. O acesso é vitalício — você pode baixar e guardar os arquivos para sempre.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Precisa ter conhecimento prévio em finanças?</div>
-        <div class="faq-a">Não. O guia começa do absoluto zero — o Capítulo 1 explica o que é um consórcio para quem nunca ouviu falar. E vai até estratégias avançadas de alavancagem de capital.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">O conteúdo é atualizado para 2026?</div>
-        <div class="faq-a">Sim. O ranking de administradoras, taxas, tendências e estratégias foram todos verificados e atualizados para 2026, incluindo as novas fintechs de consórcio digital.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Vale para consórcio de imóveis e de veículos?</div>
-        <div class="faq-a">Sim! O guia cobre todos os tipos: imóveis, veículos leves, motos, veículos pesados e até consórcio de serviços. Cada tipo tem um capítulo específico.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">E se eu não gostar?</div>
-        <div class="faq-a">Você tem 7 dias de garantia total e incondicional. Se não ficar satisfeito por qualquer motivo, devolvemos 100% do valor pago. Sem perguntas.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">O pagamento é seguro?</div>
-        <div class="faq-a">Sim. O processamento é feito pela Kiwify, plataforma líder no Brasil com mais de 1 milhão de produtos digitais vendidos. Aceita cartão de crédito, PIX e boleto.</div>
-      </div>
+      <div class="faq-item"><div class="faq-q">Como recebo o material?</div><div class="faq-a">Imediatamente após a confirmação do pagamento, você recebe um e-mail da Kiwify com acesso aos dois PDFs. Pode baixar e guardar para sempre — o acesso é vitalício.</div></div>
+      <div class="faq-item"><div class="faq-q">Preciso entender de finanças?</div><div class="faq-a">Não. O Capítulo 1 começa explicando o que é consórcio para quem nunca ouviu falar. A dificuldade sobe gradualmente até as estratégias avançadas de alavancagem.</div></div>
+      <div class="faq-item"><div class="faq-q">Serve para consórcio de carro e de imóvel?</div><div class="faq-a">Sim — o guia cobre todos os tipos: imóveis, veículos leves, motos, pesados e serviços, cada um com suas taxas, prazos e estratégias específicas.</div></div>
+      <div class="faq-item"><div class="faq-q">Já tenho consórcio. Vale a pena?</div><div class="faq-a">Especialmente para você: as estratégias de lance (Cap. 5), o calendário de meses com menor concorrência e os scripts de negociação funcionam para quem já está em um grupo.</div></div>
+      <div class="faq-item"><div class="faq-q">O conteúdo está atualizado?</div><div class="faq-a">Sim, é a edição 2026 — inclui o ranking atual de administradoras, as fintechs de consórcio digital e as tendências do mercado.</div></div>
+      <div class="faq-item"><div class="faq-q">E se eu não gostar?</div><div class="faq-a">Você tem 7 dias de garantia incondicional. Pede o reembolso direto na Kiwify e recebe 100% de volta, sem perguntas.</div></div>
     </div>
   </div>
 </section>
@@ -839,36 +682,25 @@ src="https://www.facebook.com/tr?id=100325172603211&ev=PageView&noscript=1"/></n
 <!-- FINAL CTA -->
 <section class="final-cta">
   <div class="container">
-    <h2>Pronto para construir patrimônio com inteligência?</h2>
-    <p>
-      Cada mês que você espera é um mês a mais pagando aluguel ou
-      financiamento com juros. O consórcio certo começa com o conhecimento certo.
-    </p>
-    <a href="https://kiwify.app/D9H5K1o" class="btn-main" target="_blank" style="font-size:1.05rem;padding:18px 40px;">
-      QUERO MEU GUIA POR R$ 19,00 →
-    </a>
-    <p style="margin-top:20px;font-size:.8rem;color:var(--muted)">🔒 Pagamento seguro • 📥 Acesso imediato • 🛡️ Garantia 7 dias</p>
+    <h2>Daqui a 5 anos, você vai ter <em>um patrimônio</em><br>ou uma pilha de juros pagos?</h2>
+    <p>O consórcio certo começa com o conhecimento certo. Por menos que uma pizza, você aprende o que a maioria descobre tarde demais — depois de assinar o contrato errado.</p>
+    <a href="https://kiwify.app/D9H5K1o" class="btn-main" target="_blank" style="font-size:1.1rem;padding:20px 46px;">COMEÇAR AGORA POR R$ 19 →</a>
+    <p style="margin-top:22px;font-size:.8rem;">🔒 Pagamento seguro • 📥 Acesso imediato • 🛡️ Garantia de 7 dias</p>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <p>
-    © 2026 Guia Definitivo do Consórcio. Todos os direitos reservados.<br>
-    Este produto é vendido pela plataforma <a href="https://kiwify.app/D9H5K1o" target="_blank">Kiwify</a>.
-    Dúvidas? Entre em contato pelo e-mail de suporte.<br>
-    <small>Este material tem caráter educacional. Não constitui recomendação de investimento.</small>
-  </p>
+  <p>© 2026 Guia Definitivo do Consórcio. Todos os direitos reservados.<br>
+  Produto vendido e entregue pela plataforma <a href="https://kiwify.app/D9H5K1o" target="_blank">Kiwify</a>.<br>
+  <small>Material educacional. Não constitui recomendação de investimento. Resultados variam conforme dedicação e contexto de cada leitor.</small></p>
 </footer>
 
-<!-- STICKY CTA MOBILE -->
 <div class="sticky-cta">
-  <p>Guia + Bônus por R$ 19</p>
+  <p><s>R$ 97</s> → R$ 19 • 2 ebooks + planilhas</p>
   <a href="https://kiwify.app/D9H5K1o" target="_blank">COMPRAR AGORA</a>
 </div>
 
 <script>
-  // FAQ accordion
   document.querySelectorAll('.faq-q').forEach(q => {
     q.addEventListener('click', () => {
       const a = q.nextElementSibling;
